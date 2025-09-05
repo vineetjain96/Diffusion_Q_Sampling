@@ -2,14 +2,14 @@
 
 [![arXiv](https://img.shields.io/badge/arXiv-2410.01312-b31b1b.svg)](https://arxiv.org/abs/2410.01312)
 
-JAX implementation of Diffusion Q Sampling (DQS) for continuous-control RL. Includes DeepMind suite tasks, a custom 2D Gaussian mixture environment, and sparse reward PointMaze.
+JAX implementation of Diffusion Q-Sampling (DQS) from the RLC 2025 paper [Sampling from Energy-based Policies using Diffusion](https://arxiv.org/abs/2410.01312). Includes DeepMind suite tasks, a custom 2D Gaussian mixture environment, and sparse reward PointMaze.
 
 ### Installation
 
 The recommended way to install the environment is using Conda:
 ```bash
 git clone https://github.com/vineetjain96/Diffusion_Q_Sampling.git
-cd Diffusion_Q_sampling
+cd Diffusion_Q_Sampling
 conda env create -f environment.yaml
 conda activate dqs
 ```
